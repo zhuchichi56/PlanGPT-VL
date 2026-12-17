@@ -1,6 +1,9 @@
 # 🏙️ PlanGPT-VL: Enhancing Urban Planning with Domain-Specific Vision-Language Models
 
 **[📄 Paper (EMNLP 2025 Industry Track)](https://aclanthology.org/2025.emnlp-industry.169/)** |
+**[📄 arXiv](https://arxiv.org/abs/2505.14481)** |
+**[📝 Blog](https://zhuchichi56.github.io/blog/plangpt-vl/)** |
+**[🌐 Project Page](https://plangpt.github.io/)** |
 **[🤖 Model (ModelScope)](https://modelscope.cn/models/chichi56/plangpt-VL-10K)**
 
 ---
